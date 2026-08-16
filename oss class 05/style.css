@@ -1,0 +1,18 @@
+.items{
+    background-color: pink;
+    border: 3px solid black;
+    padding: 25px;
+
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 20px;
+
+}
+.dabba-2{
+    grid-column: 2/4;
+}
+.dabba-3{
+    grid-column: 1/3;
+}

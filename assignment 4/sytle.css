@@ -1,0 +1,21 @@
+.container{
+display: flex;
+gap: 5px;
+margin-bottom:120px;
+}
+.box{
+    width: 180px;
+    height: 220px;
+    background-color: rgb(25, 23, 23);
+    color: black;
+    font-size: 90px;
+    font-weight: bold;
+    jutify-content: center;
+    align-items: center;
+}
+.search-box{
+
+}
+button{
+    background-color: rgb(57, 57, 227);
+}

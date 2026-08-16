@@ -1,0 +1,243 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    background-color:rgb(0, 0, 0)
+}
+body{
+    --twitter-color: #838282;
+    --twtter-background: #e6ecf0;
+}
+
+.sidebaroption{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: white;
+}
+.sidebaroption .material-icons, .fa-twitter {
+    padding: 20px;
+}
+.sidebaroption h2 {
+    font-weight: 800;
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+.sidebaroption:hover{
+    background-color: var(--twitter-background);
+    border-radius: 30px;
+    color: var(--twitter-color);
+    transition: color 100ms ease-out;
+}
+.sidebaroption.active{color: var(--twitter-color) ;
+    
+
+}
+.sidebar_tweet{
+
+    background-color: rgb(255, 255, 255);
+    border-radius: 40px;
+    border: none;
+    width: 215px;
+    height: 48px;
+
+}
+body{
+ display:flex;
+ height: 100vh;
+ max-width: 1300px;
+ margin-left: auto;
+ margin-right: auto;
+ padding: 0 10px;   
+}
+.sidebar{
+    border-right: 1px solid var(--tweet-background);
+    flex: 0.2;
+    min-width: 300px;
+    margin-top: 20px;
+    padding-left:20px;
+    padding-right: 20px;
+}
+
+/* feed */
+.feed { 
+    flex: 0.5;
+    border-right: 1px solid var(--twitter-background);
+    min-width: fit-content;
+    overflow-y: scroll;
+}
+.feed_header{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    border: 1px solid gray;
+    padding: 15px 20px;
+    color: white;
+    margin-bottom: 0px;
+
+}
+.feed_header h2{
+    font-size: 20px;
+  font-weight: 800;
+}
+.feed::-webkit-scrollbar{
+    display: none;
+}
+.feed{
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    border: 1px solid gray;
+}
+.tweetbox_input img{
+    border-radius: 50%;
+    height: 40px;
+}
+.tweetbox{
+    padding-bottom: 10px;
+    border-bottom: 8px solid var(--twitter-background);
+    padding-right: 10px;
+    border: 1px solid gray;
+    margin-top: 0px;
+}
+.tweetbox form {
+   display: flex;
+    flex-direction: column;
+}
+
+.tweetbox_input{
+    display: flex;
+    padding: 20px;
+}
+
+.tweetbox_input input{
+    flex: 1;
+    margin-left: 20px;
+    font-size: 20px;
+    border: none;
+    outline: none;
+}
+.tweetbox_tweetbutton{
+background-color: var(--twitter-color);
+border: none;
+color: white;
+font-weight: 900;
+border-radius: 30px;
+width: 80px;
+height: 40px;
+margin-top: 20px;
+margin-left: auto;
+
+}
+.tweetbox_footer{
+    color: white;
+}
+.post{
+    color: white;
+    display: flex;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--twitter-background);
+    padding-bottom: 10px;
+}
+/* post */
+.post_avatar img{
+    border-radius: 50%
+    height: 40px;
+}
+.post_body img{
+    width: 450p;
+    object-content: space-between;
+    margin-top: 10px;
+}
+.post_badge{
+    font-size: 14px !important;
+    color: rgb(35, 175, 240);
+}
+
+.post_headerspecial{
+    font-weight: 600;
+    font-size: 12px;
+    color: gray;
+}
+
+.post_headertext h3{ 
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.post_headerdescription{
+    margin-bottom: 10px;
+    font-size: 15px;
+
+}
+.post_body{
+    flex: 1;
+    padding: 10px;
+
+}
+
+.post_avatar{
+    padding: 20px;
+}
+.elonmusk{
+    margin-left: 55px;
+}
+
+/* widgets */
+.widgets{
+    color: white;
+    flex: 0.3;
+    margin-left: 20px;
+    margin-right: 200px;
+
+}
+
+.widgets_input{
+   display: flex;
+   align-items: center;
+   background-color: var(--twitter-background); 
+   padding: 10px;
+   border-radius: 20px;
+
+   margin-left:15px;
+}
+
+.widgets_input input {
+border: none;
+background-color: var(--twitter-background);
+outline: none;
+
+}
+
+.widgets_searchicon{
+    color: rgb(130, 129, 129);
+
+}
+.widgets_widgetcontainer{
+    margin-top: 15px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    border: 0.5px solid gray;
+
+
+}
+
+.widgets_widgetcontainer h2 {
+    font-size: 18px;
+    font-weight: 800px;
+}
+.hastagend{
+  margin-top: 10px; 
+  border: 0.5px solid grey;
+  border-radius:5px;
+}
+
+.blaze{
+    border: 0.5px solid grey;
+    border-radius: 50px;
+    height:40px;
+    margin-top:10px;
+    background-color: #020202;
+}

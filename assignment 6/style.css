@@ -1,0 +1,29 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+
+}
+header{
+    background-color:rgb(245, 71, 187);
+    height: 100px;
+    grid-column: span 3;
+    
+}
+
+nav{
+    background-color: rgb(21, 28, 34);
+    height: 600px;
+    color: white;
+}
+main{
+    background-color: rgb(241, 247, 247);
+}
+aside{
+    background-color:rgb(18, 14, 20);
+    color: white;
+}
+footer{
+    background-color: rgb(238, 54, 208);
+    height: 100px;
+    grid-column: span 3;
+}

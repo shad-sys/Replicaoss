@@ -1,0 +1,15 @@
+p{
+ color: rgb(129, 31, 31)
+}
+
+.box {
+
+}
+h1{
+    width:50vw;
+    height:98%;
+    background-color:dodgerblue
+    border: 10px solid black;
+    border-radius: 5px;
+    text-decoration-line: line-through;
+}

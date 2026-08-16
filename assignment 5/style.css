@@ -1,0 +1,33 @@
+.parent{
+    display: flex;
+    flex direction: row;
+
+
+    height: 80%;
+    width:85%;
+    
+    margin:20px;
+    align-item: center;
+}
+.child{
+    border: 2px solid black;
+
+margin: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    align-items: center;
+    height: 400px;
+    width: 300px;
+}
+*{
+    align-items: center;
+}
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+
+
